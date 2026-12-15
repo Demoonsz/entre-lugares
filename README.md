@@ -65,3 +65,29 @@ Projeto acadêmico e autoral de experimentação web. Sugestões e problemas té
 
 ---
 Desenvolvido como parte de um portfólio de tecnologia e produção audiovisual.
+
+## Contexto e decisões de criação
+
+O projeto conecta a linguagem audiovisual à experiência digital: a narrativa funciona como ponto de partida para uma navegação não linear, permitindo ao público explorar personagens e bastidores no próprio ritmo.
+
+A interface concentra a experiência em um documento HTML, reduzindo a necessidade de instalação e facilitando a distribuição do material acadêmico.
+
+## Verificação e próximos passos
+
+- Conferir a navegação e a legibilidade em telas pequenas e grandes.
+- Validar a reprodução de mídias em navegadores diferentes.
+- Manter uma alternativa de acesso externo ao vídeo caso a incorporação não esteja disponível.
+- Preservar os créditos de toda a equipe e revisar permissões de divulgação antes de incluir novas mídias.
+
+## Feedback
+
+Sugestões e problemas podem ser registrados em [Issues](https://github.com/Demoonsz/entre-lugares/issues). Ao relatar um problema, informe a versão utilizada, o ambiente, os passos para reproduzir e o resultado esperado. Não inclua dados pessoais ou credenciais.
+
+## Outros projetos do portfólio
+
+- [OpenCore Interativo](https://github.com/Demoonsz/opencore-interativo)
+- [Meu Caderno](https://github.com/Demoonsz/caderno)
+- [Fluxo](https://github.com/Demoonsz/fluxo)
+- [Finance Manager](https://github.com/Demoonsz/finance-manager)
+
+[Perfil de Gustavo Oliveira no GitHub](https://github.com/Demoonsz)
